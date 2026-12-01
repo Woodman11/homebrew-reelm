@@ -1,8 +1,8 @@
 class Reelm < Formula
   desc "Save & search YouTube transcripts locally (Chrome ext + local server)"
   homepage "https://github.com/Woodman11/reelm"
-  url "https://github.com/Woodman11/reelm/archive/refs/tags/v0.2.6.tar.gz"
-  sha256 "a703e1d938730afbe4cea387ea79e7c6ce74684a7c546d9e08c475408d6ae998"
+  url "https://github.com/Woodman11/reelm/archive/refs/tags/v1.7.0.tar.gz"
+  sha256 "583d41a564b4f8ab44bcbb773f7dfe03541bb9a0cb2f031039f3796443347d06"
   license "MIT"
 
   depends_on "go" => :build
@@ -61,6 +61,6 @@ class Reelm < Formula
   end
 
   test do
-    assert_match "usage", shell_output("#{bin}/reelm 2>&1", 1)
+    assert_match "usage", shell_output("#{bin}/reelm bogus 2>&1", 1)
   end
 end
